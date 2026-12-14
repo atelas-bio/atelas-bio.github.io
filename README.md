@@ -7,4 +7,4 @@ Claims on this page are governed by `01_standards/Atelas_Claims_Standard.md`. Re
 
 ## Custom domain
 
-`CNAME.hold-until-dns` holds `atelasbio.com`. Rename it to `CNAME` and push once the Hostinger DNS records point at GitHub, otherwise Pages redirects the github.io address to a domain that does not resolve.
+`CNAME` holds `atelasbio.com`. DNS was pointed at GitHub Pages on 14 Dec 2026: four A records on the root (185.199.108-111.153) and a `www` CNAME to `atelas-bio.github.io`, in Hostinger. Do not touch the MX records in that zone; company email runs through them.
