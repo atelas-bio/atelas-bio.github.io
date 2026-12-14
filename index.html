@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atelas Biosciences — precision gene insertion</title>
+<meta name="description" content="Atelas Biosciences builds CADI, a programmable writer for large DNA: large cargo inserted at a chosen genomic site, without a double-strand break. Applications in native-trait crops and gain-of-function data generation.">
+<link rel="canonical" href="https://atelasbio.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atelas Biosciences">
+<meta property="og:title" content="Atelas Biosciences — precision gene insertion">
+<meta property="og:description" content="Large DNA cargo inserted at a chosen genomic site, without a double-strand break.">
+<meta property="og:url" content="https://atelasbio.com/">
+<meta property="og:image" content="https://atelasbio.com/atelas-logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="atelas-logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+<style>
+  :root {
+    --navy: #0D3349;
+    --navy-2: #112B3D;
+    --panel: #14425C;
+    --orange: #E8603C;
+    --gold: #F5B842;
+    --steel-light: #7FA8BE;
+    --pale: #D6E4EE;
+    --rule: #1E4D68;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--navy);
+    color: #FFFFFF;
+    font-family: 'Carlito', Calibri, Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.65;
+    margin: 0;
+  }
+
+  .wrap {
+    max-width: 960px;
+    margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+
+  h1, h2, h3 { margin: 0; font-weight: 700; text-wrap: balance; }
+  p { margin: 0; color: var(--pale); }
+
+  .topbar { height: 7px; background: var(--orange); }
+  .botbar { height: 7px; background: var(--gold); }
+
+  header .wrap { padding-block: 46px 0; display: flex; justify-content: center; }
+  header img { width: 210px; height: auto; display: block; }
+
+  .hero .wrap { padding-block: 44px 84px; text-align: center; }
+  .hero-rule { width: 64px; height: 8px; background: var(--orange); margin: 0 auto 32px; }
+  .hero h1 {
+    font-size: clamp(34px, 6vw, 55px);
+    line-height: 1.13;
+    max-width: 17ch;
+    margin-inline: auto;
+  }
+  .hero .sub {
+    font-size: clamp(18px, 2.3vw, 22px);
+    color: var(--pale);
+    line-height: 1.5;
+    margin: 26px auto 0;
+    max-width: 52ch;
+  }
+
+  section.band { border-top: 1px solid var(--rule); }
+  section.band .wrap { padding-block: 68px; }
+
+  h2 { font-size: clamp(26px, 3.8vw, 34px); line-height: 1.2; }
+  .section-lead { margin-top: 20px; max-width: 58ch; font-size: 19px; }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 26px;
+    margin-top: 42px;
+  }
+  .cell { background: var(--panel); border-top: 7px solid var(--steel-light); padding: 26px 24px; min-width: 0; }
+  .cell:nth-child(1) { border-top-color: var(--orange); }
+  .cell:nth-child(2) { border-top-color: var(--gold); }
+  .cell h3 { font-size: 20px; margin-bottom: 9px; }
+  .cell p { font-size: 16.5px; line-height: 1.5; }
+
+  .pair {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 26px;
+    margin-top: 42px;
+  }
+  .app { background: var(--panel); border-top: 9px solid var(--orange); padding: 32px 30px; min-width: 0; }
+  .app:nth-child(2) { border-top-color: var(--gold); }
+  .app:nth-child(3) { border-top-color: var(--steel-light); }
+  .app .tag { font-size: 14px; letter-spacing: 1.5px; color: var(--orange); font-weight: 700; }
+  .app:nth-child(2) .tag { color: var(--gold); }
+  .app:nth-child(3) .tag { color: var(--steel-light); }
+  .app h3 { font-size: 23px; margin: 12px 0 14px; }
+  .app p { font-size: 17px; }
+  .app p + p { margin-top: 13px; }
+  .app p.impact {
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px solid var(--rule);
+    color: var(--gold);
+    font-weight: 700;
+  }
+
+  .people {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+    gap: 30px 26px;
+    margin-top: 42px;
+  }
+  .person { min-width: 0; }
+  .person img {
+    width: 112px; height: 112px;
+    border-radius: 56px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 18px;
+  }
+  .person h3 { font-size: 19px; }
+  .person .role { font-size: 15px; letter-spacing: 1.2px; color: var(--gold); font-weight: 700; margin-top: 6px; }
+  .person p.bio { font-size: 16px; line-height: 1.5; margin-top: 12px; }
+
+  .items { margin-top: 38px; display: grid; gap: 22px; }
+  .item { border-left: 4px solid var(--gold); padding-left: 20px; }
+  .item h3 { font-size: 19px; }
+  .item p { font-size: 16.5px; line-height: 1.5; margin-top: 6px; }
+  .item a { color: var(--gold); text-decoration: none; }
+  .item a:hover { text-decoration: underline; }
+  .item .when { font-size: 14px; letter-spacing: 1.2px; color: var(--steel-light); font-weight: 700; }
+
+  footer { border-top: 1px solid var(--rule); background: var(--navy-2); }
+  footer .wrap { padding-block: 44px 56px; }
+  footer a { color: var(--gold); text-decoration: none; font-size: 20px; }
+  footer a:hover { text-decoration: underline; }
+  .f-name { font-size: 17px; color: var(--steel-light); margin-bottom: 6px; }
+  .f-legal { font-size: 14px; color: var(--steel-light); margin-top: 26px; }
+</style>
+</head>
+<body>
+<div class="topbar"></div>
+<header>
+  <div class="wrap">
+    <img src="atelas-logo.png" alt="Atelas Bio — artificial intelligence, real biology">
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Precision gene insertion</h1>
+  </div>
+</div>
+
+<section class="band">
+  <div class="wrap">
+    <h2>CADI — Conditionally Activated DNA Insertion</h2>
+    <p class="section-lead">CRISPR targeting combined with transposase chemistry, through an AI-designed protein switch.</p>
+    <div class="grid">
+      <div class="cell"><h3>Programmable</h3><p>Directed to any chosen target in the genome.</p></div>
+      <div class="cell"><h3>Large cargo</h3><p>Designed to carry several genes in a single editing event.</p></div>
+      <div class="cell"><h3>Scarless</h3><p>Transposase enzymatic insertion does not rely on the cell's repair machinery, which is what leaves a scar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Initial focus areas</h2>
+    <div class="pair">
+      <div class="app">
+        <p class="tag">CROPS</p>
+        <h3>Stacking native traits effectively for climate-resilient crops</h3>
+        <p>Plant pests and diseases take up to 40% of global crop production every year and cost the world economy more than $220 billion (FAO). Climate change is moving them into new regions faster than conventional breeding can adapt.</p>
+        <p>The resistance genes are usually already in the crop's own species. Combining them by crossing takes years, and genes brought in from other organisms carry a regulatory burden.</p>
+        <p>CADI is designed to assemble several native genes at a single site in one step.</p>
+        <p class="impact">Durable multi-gene resistance in years rather than a decade of backcrossing.</p>
+      </div>
+      <div class="app">
+        <p class="tag">DATA GENERATION</p>
+        <h3>Generating large-scale gain-of-function data for models of biology</h3>
+        <p>About $1.8 billion was committed in October 2026 to build open experimental data for AI models of biology. The public perturbation atlases that money extends are built on genes switched off or drugs applied.</p>
+        <p>Almost nothing records what happens when a gene is added.</p>
+        <p>CADI is designed to add genes at a chosen site. Atelas will generate those datasets and release them publicly.</p>
+        <p class="impact">A public atlas of what adding a gene does, alongside the knockdown atlases models learn from today.</p>
+      </div>
+      <div class="app">
+        <p class="tag">CELL THERAPY</p>
+        <h3>Improving safety and efficacy for cell therapies</h3>
+        <p>Seven CAR-T products are approved, at a US list price averaging around $444,000, each one made outside the body for a single patient. As of October 2025, 54 companies were building versions that work inside the body, where the cells cannot be screened before they are given.</p>
+        <p>A cell therapy needs several genes in one cell: a receptor, a safety switch, a marker. Lentivirus caps the cargo near 9 kb and lands at random sites.</p>
+        <p>CADI is designed to insert the whole construct at one chosen locus. The transposase does the chemistry, so insertion does not depend on homology-directed repair, which works only in dividing cells.</p>
+        <p class="impact">A receptor and its controls in one edit at a known site, in cells that are not dividing, in patients who carry the edit for decades.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Experienced team with a track record in AI, biology and go-to-market strategy</h2>
+    <p class="section-lead">Backgrounds in genome editing, protein design, synthetic biology and the commercialisation of biological platforms.</p>
+    <div class="people">
+      <div class="person">
+        <img src="team-jeff.png" alt="Jeff Graf">
+        <h3>Jeff Graf, PhD</h3>
+        <p class="role">CO-FOUNDER &amp; CEO</p>
+        <p class="bio">Entrepreneur, scientist and biotech executive. Ex-McKinsey, with 15 years in go-to-market strategy across industries and a track record of signing deals and bringing new technologies to market.</p>
+      </div>
+      <div class="person">
+        <img src="team-luis.png" alt="Luis Iniesta">
+        <h3>Luis Iniesta</h3>
+        <p class="role">CO-FOUNDER</p>
+        <p class="bio">Strategic product developer and synthetic biology expert, with a track record leading teams across high-throughput synthetic biology, M&amp;A, business development, materials science and genome editing at Zymergen and Aether.</p>
+      </div>
+      <div class="person">
+        <img src="team-alfredo.png" alt="Alfredo Quijano">
+        <h3>Alfredo Quijano, PhD</h3>
+        <p class="role">SCIENTIFIC ADVISOR</p>
+        <p class="bio">Serial entrepreneur, co-founder and CSO of Monod Bio and co-founder of Neoleukin Therapeutics. PhD from the Baker Lab, and an expert in AI-designed controllable protein systems.</p>
+      </div>
+      <div class="person">
+        <img src="team-brian.png" alt="Brian Chaikind">
+        <h3>Brian Chaikind, PhD</h3>
+        <p class="role">LEAD SCIENTIST</p>
+        <p class="bio">More than ten years pioneering next-generation genome editing. Developed CRISPR enzymes with new capabilities at Mammoth Biosciences, using protein engineering, metagenomic mining and high-throughput screening.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Press and awards</h2>
+    <div class="items">
+      <div class="item">
+        <p class="when">2026</p>
+        <h3>Activate Planetary Health Green Ticket, MBC BioLabs</h3>
+        <p>Won on a pitch to the climate track. One year of lab space and equipment in San Carlos, California.</p>
+      </div>
+      <div class="item">
+        <p class="when">MARCH 2025</p>
+        <h3>Genetic Engineering &amp; Biotechnology News</h3>
+        <p>CADI covered in "Making the Big Move: Techniques Evolve to Transfer Large DNA Cargos". <a href="https://www.genengnews.com/topics/genome-editing/making-the-big-move-techniques-evolve-to-transfer-large-dna-cargos/" rel="noopener">Read it</a></p>
+      </div>
+      <div class="item">
+        <p class="when">NOVEMBER 2026</p>
+        <h3>AI Discovery Platforms forum, MBC BioLabs, San Francisco</h3>
+        <p>Poster and lightning talk on CADI as the write arm of the virtual cell.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="f-name">Contact</p>
+    <p><a href="mailto:jeff@atelasbio.com">jeff@atelasbio.com</a></p>
+    <p class="f-legal">Atelas Biosciences, Inc. · San Francisco, California</p>
+  </div>
+</footer>
+<div class="botbar"></div>
+</body>
+</html>
